@@ -2,9 +2,6 @@
 Vectorless RAG — FastAPI Application
 Zero embeddings. Zero vector DB. BM25 + Ollama.
 """
-import utils.clients
-import utils.http_session
-import utils.transport
 import utils.session
 from contextlib import asynccontextmanager
 from pathlib import Path
