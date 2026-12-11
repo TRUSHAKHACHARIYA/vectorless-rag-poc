@@ -12,14 +12,14 @@ venv/
 .venv/
 
 # Environment
+.env
 
 # Uploads & runtime data
 data/
 
 # IDE / OS
+.vscode/
 .idea/
 *.swp
 .DS_Store
 Thumbs.db
-node_modules
-config.bat
